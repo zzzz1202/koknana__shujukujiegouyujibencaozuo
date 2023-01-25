@@ -181,17 +181,114 @@ $schema: Dialog
           - 只不过，Excel配置字段数据类型的过程，不利于小白理解。
           - |
             <table>
-            <tr>
-              <td><strong>腾讯(企微)文档 - 传统工作表</strong></td>
-              <td><strong>Microsoft Excel</strong></td>
-            </tr> 
               <tr>
-                <td><img src="https://static.cleword.cn/uploads/56f2bf03/vIucEMQUCx350xasydVuN.webp.png" height="200" width="200"></td>
-              </tr>
+                <td><strong>腾讯(企微)文档 - 传统工作表</strong></td>
+                <td><strong>Microsoft Excel</strong></td>
+              </tr> 
+                <tr>
+                  <td><img src="https://static.cleword.cn/uploads/56f2bf03/vIucEMQUCx350xasydVuN.webp.png" height="200" width="200"></td>
+                </tr>
+                <tr>
+                  <td><img src="https://static.cleword.cn/uploads/56f2bf03/rgPyyrZiayeRTutnEH-0E.webp.png" height="200" width="200"></td>
+                  <td><img src="https://static.cleword.cn/uploads/56f2bf03/Vpo-Ad81JRScNFYdMJ-A-.webp.png" height="200" width="200"></td>
+                </tr>
+              </table>
+          - |
+          - 可以看到，类似操作在Excel叫“数据验证”，有其它版本的Excel还叫成“有效性”。是不是跟课本的概念特别像？
+          - 所以在字段类型的设置方面，Excel和SQL都偏复杂，Access只能说稍微好点，而多维表格是最方便的。
+          - 但反过来，在数据验证规则上，vika无法做到像Access、SQL、Excel那样细致了。
+          - vika里的大部分字段类型，在Access和SQL基本都有对应。这里我只挑几个来对比各平台的操作差异。
+    
+    - 图片:
+        地址: https://static.cleword.cn/uploads/56f2bf03/Qlj7IeVBCr8Fjh8LXy9WG.webp.png
+
+    - 大纲:
+        标题: 5.1 选择题 VS 查阅导航
+        等级: 2
+
+    - 发言:
+        谁: 毛毛
+        说:
+          - 对于选择题，无论是多维表格还是传统问卷工具，设置起来比Access方便些。
+          - 多维表格的单选，还能弄成下拉菜单的形式。
+          - |
+            <table>
               <tr>
-                <td><img src="https://static.cleword.cn/uploads/56f2bf03/rgPyyrZiayeRTutnEH-0E.webp.png" height="200" width="200"></td>
-                <td><img src="https://static.cleword.cn/uploads/56f2bf03/Vpo-Ad81JRScNFYdMJ-A-.webp.png" height="200" width="200"></td>
-              </tr>  
+                <td><strong>vika</strong></td>
+                <td><strong>腾讯收集表</strong></td>
+                <td><strong>问卷星</strong></td>
+              </tr> 
+                <tr>
+                  <td><img src="https://static.cleword.cn/uploads/56f2bf03/rAz4_ryYDXg916-jKWzxC.webp.png" height="200" width="200"></td>
+                  <td><img src="https://static.cleword.cn/uploads/56f2bf03/2DjPpvr4O0NKzGgwoQ8Kf.webp.png" height="200" width="200"></td>
+                </tr>
+                <tr>                  
+                  <td><img src="https://static.cleword.cn/uploads/56f2bf03/BGvOyZD-EpGx8jTNZntWr.webp.png" height="200" width="200"></td>
+                </tr>
+                <tr>                  
+                  <td><img src="https://static.cleword.cn/uploads/56f2bf03/lMZLgh8hhg9Z9bAsSkVII.webp.png" height="200" width="200"></td>
+                </tr>
+              </table>
+            - |
+            - 而在Access，配置选择题还稍微麻烦些。
+            - 具体步骤是【查阅向导】👉【自行键入所需值】。
+            - |
+              [Access怎么设置下拉列表?（点击即可打开）](https://jingyan.baidu.com/article/17bd8e52f755dbc4ab2bb880.html) 
+            - |
+              <table>
+                <tr>
+                  <td><strong><img src="https://static.cleword.cn/uploads/56f2bf03/YduSk9lxA6ar_TaiBW3_x.webp.png" height="200" width="200"></strong></td>
+                  <td><strong><img src="https://static.cleword.cn/uploads/56f2bf03/VYjdMQwqgxvoo9iJmuadK.webp.png" height="200" width="200"></strong></td>
+                  <td><strong><img src="https://static.cleword.cn/uploads/56f2bf03/k1dNJlhaZ3oCwFZgsAZI1.webp.png" height="200" width="200"></strong></td>
+                  <td><strong><img src="https://static.cleword.cn/uploads/56f2bf03/KlBfR-4h3n7JiWQKy26ap.webp.png" height="200" width="200"></strong></td>
+                </tr>
+              </table> 
+            - |
+            - 之所以步骤更多，是因为Access【查阅向导】字段，在vika除了对应选择题，还对应神奇关联题。
+            - 神奇关联题与选择题有一定渊源，所以在Access它们是一起的。
+            - 但神奇关联用来连接其他表的数据，能更灵活调整选项。
+            - 这些在L4《跨表关联×数据库设计》会细讲。
+
+    - 大纲:
+        标题: 5.2 数据有效性验证规则
+        等级: 2
+
+    - 发言:
+        谁: 毛毛
+        说:
+          - 【学号】【手机号】等字段，在多维表格应设成【数字】类型。
+          - 但实际收集完之后，后台还要看多少位数、数字怎样组合才符合条件，从而过滤掉无效数据。
+          - 这可不是设置成【数字】类型就够了的。对此，传统表单工具还有一个利器：数据验证规则的设置。
+          - 不得不说，传统问卷工具在这方面考虑得很精细。除了填数字有位数范围限制、填日期有时间范围之外，还能给文本类字段设置字符位数、字段宽度等。
+          - 有需要的地方，甚至能用通配符，给出复杂的验证规则，比如姓名的第一个字符只能是“李”。编程中的“正则表达式”可实现类似的功能，但符号上差异较大。
+          - 这些数据验证功能，在Access和SQL也有同样精细的配置。而vika目前只能用字段类型，来做最初步的数据验证。
+          - vika做不到从源头卡住无效信息的录入，但后期能用【智能公式】字段自动过滤无效信息。详情请见L6《智能公式和神奇引用》。 
+
+    - 大纲:
+        标题: 6.SQL语法初探
+        等级: 1
+
+    - 发言:
+        谁: 毛毛
+        说:
+          - 听学过数据库的同学说，SQL代码题要么往死里记，要么靠着刷题来循环记忆。
+          - 翻看课本目录，发现SQL基本都集中在一个章节来讲。
+          - 这会造成知识点过于密集的情况，也是大多数人学不懂SQL的客观原因之一。
+          - 这门课里，我们会把SQL知识点分散到各关卡，用可视化工具来类比复杂的SQL，同时介绍语法背后的规律。
+          - 今天教的SQL，只涉及本关卡内容：
+            1、表操作&列操作（问卷题目修改）
+            2、行记录的操作（问卷提交和修改）
+
+    - 图片:
+        地址: https://static.cleword.cn/uploads/56f2bf03/GuAGK7AiiWFUmuQbL62Fb.webp.png
+
+    - 发言:
+        谁: 毛毛
+        说:
+          - 在交互课学习SQL时，我们会先给你对应的语法模板，然后用实际操作举例，介绍如何套用这些模板。
+          -     
+
+                 
 
 
                  
