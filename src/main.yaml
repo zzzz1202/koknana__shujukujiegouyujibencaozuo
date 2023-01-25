@@ -402,7 +402,6 @@ $schema: Dialog
     - 发言:
         谁: 毛毛
         说:
-          - |
           - 语法详见👇
           - |
             [SQL INSERT INTO 语句（点击即可打开）](https://www.runoob.com/sql/sql-insert.html)
@@ -434,7 +433,6 @@ $schema: Dialog
     - 发言:
         谁: 毛毛
         说:
-          - |
           - 语法详见👇
           - |
             [SQL UPDATE 语句（点击即可打开）](https://www.runoob.com/sql/sql-update.html)
@@ -464,7 +462,6 @@ $schema: Dialog
     - 发言:
         谁: 毛毛
         说:
-          - |
           - 语法详见👇
           - |
             [SQL DELETE 语句（点击即可打开）](https://www.runoob.com/sql/sql-delete.html)
