@@ -27,9 +27,8 @@ $schema: Dialog
     - 发言:
         谁: 毛毛
         说:
-          - |
-              在这个练习场中，我们将进行以下操作
-              1.题目的增加
+          - 在这个练习场中，我们将进行以下操作
+          - 1.题目的增加
 
     - 图片:
         地址: https://static.cleword.cn/uploads/56f2bf03/cwfG8vgNPwBbYywD4wJEH.webp.png             
