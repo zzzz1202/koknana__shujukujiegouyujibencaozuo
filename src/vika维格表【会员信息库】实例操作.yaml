@@ -160,13 +160,31 @@ $schema: Dialog
           - 前面在传统工具设计练习中我们也提到过【编辑列描述】
           - 正好在这里把各个技术平台对于【列描述】的称呼都介绍一下
           - |
-            ##技术平台##           ##称呼## 
-              SQL             COMMENT（字段注释）
-              Access          字段说明
-              问卷星          填写提示
-              vika表          列描述
-              腾讯收集表       题目描述
-
+            <table>
+            <tr>
+                <td><strong>技术平台</strong></td>
+                <td><strong>称呼</strong></td>              
+            </tr>            
+                <tr>
+                  <td>SQL</td>
+                  <td>COMMENT（字段注释）</td>
+                <tr>
+                <tr>
+                  <td>Access</td>
+                  <td>字段说明</td>
+                <tr>                
+                <tr>                    
+                  <td>问卷星</td>
+                  <td>填写提示</td>
+                <tr>
+                  <td>vika表</td>
+                  <td>列描述</td>
+                <tr>  
+                  <td>腾讯收集表</td>
+                  <td>题目描述</td>
+                </tr>
+            </table>
+            
     - 大纲:
         标题: 7. 生成神奇表单 
         等级: 1
