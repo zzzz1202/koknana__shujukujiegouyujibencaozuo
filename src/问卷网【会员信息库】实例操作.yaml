@@ -22,7 +22,7 @@ $schema: Dialog
         等级: 1
 
     - 更新练习场:
-        内嵌路径: 
+        内嵌路径: https://www.wenjuan.com/edit/survey/63d0cd635d2f823afbecca40/?create=1#apply
 
     - 发言:
         谁: 毛毛
@@ -32,10 +32,45 @@ $schema: Dialog
               1.题目的增加
 
     - 图片:
-        地址:              
+        地址: https://static.cleword.cn/uploads/56f2bf03/cwfG8vgNPwBbYywD4wJEH.webp.png             
 
     - 发言:
         谁: 毛毛
         说:
-          - |
-              2.   
+          - 2.题目的删除
+
+    - 图片:
+        地址: https://static.cleword.cn/uploads/56f2bf03/JKC_iq0s2Kk5I3qIDIMWk.webp.png
+
+    - 发言:
+        谁: 毛毛
+        说:
+          - 3.题目的修改
+
+    - 图片:
+        地址: https://static.cleword.cn/uploads/56f2bf03/bH7EWuZMKnn_bK_q2Je4G.webp.png
+
+    - 发言:
+        谁: 毛毛
+        说:
+          - 修改类型:【单项填空】
+
+
+    - 发言:
+        谁: 毛毛
+        说:
+          - 4.调整题目排序
+
+    - 图片:
+        地址: https://static.cleword.cn/uploads/56f2bf03/1MFGntte1g7zCNDXspupz.webp.png
+
+    - 发言:
+        谁: 毛毛
+        说:
+          - 5.编辑填写提示
+
+
+    - 发言:
+        谁: 毛毛
+        说:
+          - 6.将问卷导出为excel表格
