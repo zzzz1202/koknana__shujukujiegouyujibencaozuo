@@ -1,0 +1,72 @@
+$schema: Dialog
+
+对话:
+  标题: 腾讯文档 收集表【会员信息库】实例操作
+  
+  大纲列表:
+    - 标题: 腾讯文档 收集表【会员信息库】实例操作
+      等级: 1
+
+      
+  人物列表:
+    - 姓名: 毛毛  
+      地址: https://static.cleword.cn/uploads/e9937b29/7lF_laun5RonFfosfZH6K.png
+                
+    - 姓名: 大乾  
+      方向: right   
+      地址: https://static.cleword.cn/images/51wCWhPxfG3HN0vqnQ1Lz.png
+
+  内容:
+    - 大纲:
+        标题: 腾讯文档 收集表【会员信息库】实例操作
+        等级: 1
+
+    - 更新练习场:
+        内嵌路径: https://docs.qq.com/form/page/DYk1mbERMVkFodHdy?u=e42dfcb9531e45069f89c17b052de50d#/edit
+
+    - 发言:
+        谁: 毛毛
+        说:
+          - 在这个练习场中，我们将进行以下操作
+          - 1.题目的增加
+
+
+    - 图片:
+        地址: https://static.cleword.cn/uploads/56f2bf03/Bpt4TU3o56rov2YHkMiPl.webp.png             
+
+    - 发言:
+        谁: 毛毛
+        说:
+          - 2.题目的删除
+
+    - 图片:
+        地址: https://static.cleword.cn/uploads/56f2bf03/JKC_iq0s2Kk5I3qIDIMWk.webp.png
+
+    - 发言:
+        谁: 毛毛
+        说:
+          - 3.题目的修改
+
+    - 图片:
+        地址: https://static.cleword.cn/uploads/56f2bf03/bH7EWuZMKnn_bK_q2Je4G.webp.png
+
+    - 发言:
+        谁: 毛毛
+        说:
+          - 修改类型:【单项填空】
+
+    - 发言:
+        谁: 毛毛
+        说:
+          - 4.调整题目排序
+
+    - 图片:
+        地址: https://static.cleword.cn/uploads/56f2bf03/1MFGntte1g7zCNDXspupz.webp.png
+
+    - 发言:
+        谁: 毛毛
+        说:
+          - 5.编辑填写提示
+
+    - 图片:
+        地址: https://static.cleword.cn/uploads/56f2bf03/of0e8gNTDn1o91iRRCMLR.webp.png
