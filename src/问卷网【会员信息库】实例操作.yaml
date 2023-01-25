@@ -99,7 +99,12 @@ $schema: Dialog
         谁: 毛毛
         说:
           - 9.允许参与者修改问卷
-          [如何设置允许提交问卷后修改答卷（点击即可打开）](https://www.wenjuan.com/helpcenter/detail/6109f8ece6dfbb53e97f1675/)
+ 
+    - 发言:
+        谁: 毛毛
+        说:
+          - |
+           [如何设置允许提交问卷后修改答卷（点击即可打开）](https://www.wenjuan.com/helpcenter/detail/6109f8ece6dfbb53e97f1675/)
 
     - 图片:
         地址: https://static.cleword.cn/uploads/56f2bf03/YZdNXAiEYm98O34xjhIng.webp.png            
