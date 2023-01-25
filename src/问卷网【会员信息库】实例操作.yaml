@@ -55,7 +55,6 @@ $schema: Dialog
         说:
           - 修改类型:【单项填空】
 
-
     - 发言:
         谁: 毛毛
         说:
@@ -69,8 +68,13 @@ $schema: Dialog
         说:
           - 5.编辑填写提示
 
+    - 图片:
+        地址: https://static.cleword.cn/uploads/56f2bf03/YxkIBJFUOYxrDoDi5uCoB.webp.png
 
     - 发言:
         谁: 毛毛
         说:
           - 6.将问卷导出为excel表格
+
+    - 图片:
+        地址: https://static.cleword.cn/uploads/56f2bf03/cU4FBHLzAiyVdyqBKNdQu.webp.png
