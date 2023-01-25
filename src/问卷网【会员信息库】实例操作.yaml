@@ -69,7 +69,7 @@ $schema: Dialog
           - 5.编辑填写提示
 
     - 图片:
-        地址: https://static.cleword.cn/uploads/56f2bf03/YxkIBJFUOYxrDoDi5uCoB.webp.png
+        地址: https://static.cleword.cn/uploads/56f2bf03/of0e8gNTDn1o91iRRCMLR.webp.png
 
     - 发言:
         谁: 毛毛
@@ -78,3 +78,28 @@ $schema: Dialog
 
     - 图片:
         地址: https://static.cleword.cn/uploads/56f2bf03/cU4FBHLzAiyVdyqBKNdQu.webp.png
+
+    - 发言:
+        谁: 毛毛
+        说:
+          - 7.设置必填项（NOT NULL 非空约束）
+
+    - 图片:
+        地址: https://static.cleword.cn/uploads/56f2bf03/bzE8elrRmuMwySClzcuB0.webp.png
+
+    - 发言:
+        谁: 毛毛
+        说:
+          - 8.限制微信用户填写次数
+            
+    - 图片:
+        地址: https://static.cleword.cn/uploads/56f2bf03/EbpXwMrEPuhOr9PBRLzT7.webp.png            
+            
+    - 发言:
+        谁: 毛毛
+        说:
+          - 9.允许参与者修改问卷
+          [如何设置允许提交问卷后修改答卷（点击即可打开）](https://www.wenjuan.com/helpcenter/detail/6109f8ece6dfbb53e97f1675/)
+
+    - 图片:
+        地址: https://static.cleword.cn/uploads/56f2bf03/YZdNXAiEYm98O34xjhIng.webp.png            
