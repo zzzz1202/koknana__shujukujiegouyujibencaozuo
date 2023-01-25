@@ -83,7 +83,7 @@ $schema: Dialog
           - 7.设置必填项（NOT NULL 非空约束）
 
     - 图片:
-        地址: https://static.cleword.cn/uploads/56f2bf03/bzE8elrRmuMwySClzcuB0.webp.png
+        地址: https://static.cleword.cn/uploads/56f2bf03/Jmyv7pcr37GvnzLbOHG2a.webp.png
 
     - 发言:
         谁: 毛毛
@@ -91,7 +91,7 @@ $schema: Dialog
           - 8.不允许填写人提交多项
             
     - 图片:
-        地址: https://static.cleword.cn/uploads/56f2bf03/EbpXwMrEPuhOr9PBRLzT7.webp.png            
+        地址: https://static.cleword.cn/uploads/56f2bf03/ZUiFdmq-h4JmpqNKtsROi.webp.png            
             
     - 发言:
         谁: 毛毛
@@ -99,4 +99,10 @@ $schema: Dialog
           - 9.允许参与者修改问卷
  
     - 图片:
-        地址: https://static.cleword.cn/uploads/56f2bf03/YZdNXAiEYm98O34xjhIng.webp.png
+        地址: https://static.cleword.cn/uploads/56f2bf03/dg9-8f4qG2Cf6bAsofoHm.webp.png
+
+    - 发言:
+        谁: 毛毛
+        说:
+          - 到这里相信你已经掌握了用传统工具设计报名系统的基础操作~
+                  
