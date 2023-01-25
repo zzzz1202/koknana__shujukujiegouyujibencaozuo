@@ -37,4 +37,4 @@ $schema: Dialog
     - Utterance:
         name: 毛毛
         messages:
-          - 课前检测                    
+          - 课前检测完成！！！                    
