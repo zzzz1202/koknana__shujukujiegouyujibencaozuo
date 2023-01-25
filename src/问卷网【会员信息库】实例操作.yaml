@@ -1,0 +1,115 @@
+$schema: Dialog
+
+对话:
+  标题: 问卷网【会员信息库】实例操作
+  
+  大纲列表:
+    - 标题: 问卷网【会员信息库】实例操作
+      等级: 1
+
+      
+  人物列表:
+    - 姓名: 毛毛  
+      地址: https://static.cleword.cn/uploads/e9937b29/7lF_laun5RonFfosfZH6K.png
+                
+    - 姓名: 大乾  
+      方向: right   
+      地址: https://static.cleword.cn/images/51wCWhPxfG3HN0vqnQ1Lz.png
+
+  内容:
+    - 大纲:
+        标题: 问卷网【会员信息库】实例操作
+        等级: 1
+
+    - 更新练习场:
+        内嵌路径: https://www.wenjuan.com/edit/survey/63d0cd635d2f823afbecca40/?create=1#apply
+
+    - 发言:
+        谁: 毛毛
+        说:
+          - 在这个练习场中，我们将进行以下操作
+          - 1.题目的增加
+
+    - 图片:
+        地址: https://static.cleword.cn/uploads/56f2bf03/cwfG8vgNPwBbYywD4wJEH.webp.png             
+
+    - 发言:
+        谁: 毛毛
+        说:
+          - 2.题目的删除
+
+    - 图片:
+        地址: https://static.cleword.cn/uploads/56f2bf03/JKC_iq0s2Kk5I3qIDIMWk.webp.png
+
+    - 发言:
+        谁: 毛毛
+        说:
+          - 3.题目的修改
+
+    - 图片:
+        地址: https://static.cleword.cn/uploads/56f2bf03/bH7EWuZMKnn_bK_q2Je4G.webp.png
+
+    - 发言:
+        谁: 毛毛
+        说:
+          - 修改类型:【单项填空】
+
+    - 发言:
+        谁: 毛毛
+        说:
+          - 4.调整题目排序
+
+    - 图片:
+        地址: https://static.cleword.cn/uploads/56f2bf03/1MFGntte1g7zCNDXspupz.webp.png
+
+    - 发言:
+        谁: 毛毛
+        说:
+          - 5.编辑填写提示
+
+    - 图片:
+        地址: https://static.cleword.cn/uploads/56f2bf03/of0e8gNTDn1o91iRRCMLR.webp.png
+
+    - 发言:
+        谁: 毛毛
+        说:
+          - 6.将问卷导出为excel表格
+
+    - 图片:
+        地址: https://static.cleword.cn/uploads/56f2bf03/cU4FBHLzAiyVdyqBKNdQu.webp.png
+
+    - 发言:
+        谁: 毛毛
+        说:
+          - 7.设置必填项（NOT NULL 非空约束）
+
+    - 图片:
+        地址: https://static.cleword.cn/uploads/56f2bf03/bzE8elrRmuMwySClzcuB0.webp.png
+
+    - 发言:
+        谁: 毛毛
+        说:
+          - 8.限制微信用户填写次数
+            
+    - 图片:
+        地址: https://static.cleword.cn/uploads/56f2bf03/EbpXwMrEPuhOr9PBRLzT7.webp.png            
+            
+    - 发言:
+        谁: 毛毛
+        说:
+          - 9.允许参与者修改问卷
+ 
+    - 图片:
+        地址: https://static.cleword.cn/uploads/56f2bf03/YZdNXAiEYm98O34xjhIng.webp.png             
+ 
+    - 发言:
+        谁: 毛毛
+        说:
+          - |
+           [如何设置允许提交问卷后修改答卷（点击即可打开）](https://www.wenjuan.com/helpcenter/detail/6109f8ece6dfbb53e97f1675/)
+
+    - 发言:
+        谁: 毛毛
+        说:
+          - 恭喜你！现在你已经掌握了用问卷网/问卷星设计信息库的基础操作！
+          - 虽然说这只演示了问卷网的操作，但是问卷星的也相差无几啦~
