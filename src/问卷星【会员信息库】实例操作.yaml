@@ -1,0 +1,22 @@
+$schema: Dialog
+
+对话:
+  标题: 腾讯报名系统演示
+  
+  大纲列表:
+    - 标题: 报名系统演示
+      等级: 1
+
+      
+  人物列表:
+    - 姓名: 毛毛  
+      地址: https://static.cleword.cn/uploads/e9937b29/7lF_laun5RonFfosfZH6K.png
+                
+    - 姓名: 大乾  
+      方向: right   
+      地址: https://static.cleword.cn/images/51wCWhPxfG3HN0vqnQ1Lz.png
+
+  内容:
+    - 大纲:
+        标题: 报名系统演示
+        等级: 1
