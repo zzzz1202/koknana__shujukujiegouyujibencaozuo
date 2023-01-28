@@ -23,12 +23,12 @@ $schema: Dialog
 
     - 更新练习场:
         内嵌路径: https://www.wenjuan.com/list/
-        
+
     - 发言:
         谁: 毛毛
         说:
           - 在这个练习场中，我们将进行以下操作
-          - 1.题目的增加
+          - 1. 题目的增加
 
     - 图片:
         地址: https://static.cleword.cn/uploads/56f2bf03/cwfG8vgNPwBbYywD4wJEH.webp.png             
@@ -36,7 +36,7 @@ $schema: Dialog
     - 发言:
         谁: 毛毛
         说:
-          - 2.题目的删除
+          - 2. 题目的删除
 
     - 图片:
         地址: https://static.cleword.cn/uploads/56f2bf03/JKC_iq0s2Kk5I3qIDIMWk.webp.png
@@ -44,7 +44,7 @@ $schema: Dialog
     - 发言:
         谁: 毛毛
         说:
-          - 3.题目的修改
+          - 3. 题目的修改
 
     - 图片:
         地址: https://static.cleword.cn/uploads/56f2bf03/bH7EWuZMKnn_bK_q2Je4G.webp.png
@@ -57,7 +57,7 @@ $schema: Dialog
     - 发言:
         谁: 毛毛
         说:
-          - 4.调整题目排序
+          - 4. 调整题目排序
 
     - 图片:
         地址: https://static.cleword.cn/uploads/56f2bf03/1MFGntte1g7zCNDXspupz.webp.png
@@ -65,7 +65,7 @@ $schema: Dialog
     - 发言:
         谁: 毛毛
         说:
-          - 5.编辑填写提示
+          - 5. 编辑填写提示
 
     - 图片:
         地址: https://static.cleword.cn/uploads/56f2bf03/of0e8gNTDn1o91iRRCMLR.webp.png
@@ -73,7 +73,7 @@ $schema: Dialog
     - 发言:
         谁: 毛毛
         说:
-          - 6.将问卷导出为excel表格
+          - 6. 将问卷导出为excel表格
 
     - 图片:
         地址: https://static.cleword.cn/uploads/56f2bf03/cU4FBHLzAiyVdyqBKNdQu.webp.png
@@ -81,7 +81,7 @@ $schema: Dialog
     - 发言:
         谁: 毛毛
         说:
-          - 7.设置必填项（NOT NULL 非空约束）
+          - 7. 设置必填项（NOT NULL 非空约束）
 
     - 图片:
         地址: https://static.cleword.cn/uploads/56f2bf03/bzE8elrRmuMwySClzcuB0.webp.png
@@ -89,7 +89,7 @@ $schema: Dialog
     - 发言:
         谁: 毛毛
         说:
-          - 8.限制微信用户填写次数
+          - 8. 限制微信用户填写次数
             
     - 图片:
         地址: https://static.cleword.cn/uploads/56f2bf03/EbpXwMrEPuhOr9PBRLzT7.webp.png            
@@ -97,7 +97,7 @@ $schema: Dialog
     - 发言:
         谁: 毛毛
         说:
-          - 9.允许参与者修改问卷
+          - 9. 允许参与者修改问卷
  
     - 图片:
         地址: https://static.cleword.cn/uploads/56f2bf03/YZdNXAiEYm98O34xjhIng.webp.png             
