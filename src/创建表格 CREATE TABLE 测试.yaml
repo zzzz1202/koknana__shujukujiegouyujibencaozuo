@@ -1,0 +1,39 @@
+$schema: Dialog
+
+对话:
+  标题: 创建表格 CREATE TABLE 测试
+     
+  人物列表:
+    - 姓名: 毛毛 
+      地址: https://static.cleword.cn/uploads/e9937b29/7lF_laun5RonFfosfZH6K.png
+
+  内容:
+
+    - 旁白: 正在进入 【创建表格 CREATE TABLE 测试】
+
+    - 大纲:
+        标题: 创建表格 CREATE TABLE 测试
+        等级: 1
+
+    - 发言:
+        谁: 毛毛
+        说:
+        - 请你完成下面检测题。
+
+    - Survey:
+        type: radio
+        title: 关于【创建表格 CREATE TABLE】操作的测试
+                Q：你使用了问卷模板来创建问卷，并命名为“班级通讯录”。该问卷模板包含【姓名】【性别】【手机号】3列。请你用SQL翻译该操作。
+        options:
+          - A. DROP TABLE 班级通讯录 (姓名 TEXT, 性别 SET('男', '女'), 手机号 DOUBLE)
+          - B. CREATE TABLE 班级通讯录 (姓名 TEXT, 性别 SET('男', '女'), 手机号 DOUBLE)
+          - C. CREATE TABLE 班级通讯录 (TEXT 姓名, SET('男', '女') 性别, DOUBLE 手机号)
+          - D. CREATE TABLE 班级通讯录 (姓名 TEXT, 性别 ENUM('男', '女'), 手机号 DOUBLE)
+        answer:
+          - D. CREATE TABLE 班级通讯录 (姓名 TEXT, 性别 ENUM('男', '女'), 手机号 DOUBLE)
+
+    - Utterance:
+        name: 毛毛
+        messages:
+          - 测试完成！！！
+          - 你答对了吗？                   
