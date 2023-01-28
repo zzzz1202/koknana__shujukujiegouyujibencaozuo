@@ -409,22 +409,6 @@ $schema: Dialog
         标题: 删除列 DROP COLUMN 测试
         描述: 针对删除列 DROP COLUMN 知识的测试
 
-    - SQL沙盒:
-        类型: sqlite
-        数据: ALTER TABLE 新建维格表 CHANGE 标题 姓名 CHAR;
-
-    - SQL沙盒:
-        类型: sqlite
-        数据: ALTER TABLE 新建维格表 CHANGE 选项 性别 ENUM('男','女');          
-
-    - SQL沙盒:
-        类型: sqlite
-        数据: ALTER TABLE 学生信息表 ADD 年级专业班级 CHAR; 
-
-    - SQL沙盒:
-        类型: sqlite
-        数据: ALTER TABLE 学生信息表 ADD 政治面貌 ENUM('群众','团员（未提交入党申请书）','团员（已提交入党申请书）','团员（入党积极分子）','团员（发展对象）','中共预备党员','中共党员');  
-
     - 大纲:
         标题: 6.1.3 修改列
         等级: 3
