@@ -319,27 +319,41 @@ $schema: Dialog
             - select有“选择”的意思，用于查询和筛选行记录。具体将在L3学习关卡展开。
 
     - 大纲:
-        标题: 6.1 表操作&列操作
+        标题: 6.1 列操作
         等级: 2
 
+    - 图片:
+        地址: https://static.cleword.cn/uploads/56f2bf03/WvvHPNkRzx0_kPIei1z4Y.webp.png
+
+    - 发言:
+        谁: 毛毛
+        说:
+          - 我们知道，数据表里字段（列）的增、删、改，无外乎就是问卷题目的添加、删除、修改。
+          - 修改的操作又可分为修改列名、修改列类型、修改字段排序。
+          - 接下来，主要是看看SQL该怎么套用。
+          - 我们先以【添加字段】的操作举例。
+
     - 大纲:
-        标题: 6.1.1 修改表中的列 (ALTER TABLE)
+        标题: 6.1.1 添加列 ADD COLUMN
         等级: 3
 
+    - 图片:
+        地址: https://static.cleword.cn/uploads/56f2bf03/2eJXMGTTbXGYLGFRUFL1s.webp.png    
+
     - 发言:
         谁: 毛毛
         说:
-          - 我们先从较简单的字段修改操作，开始类比SQL语法。
+          - 为便于讲解模板的套用，我们用大写表示SQL关键字，小写表示元素代换的地方；用多处颜色高亮，来标注实际信息对应的变量名。
+          - 如上述语法中，需要代入实际数据的地方，有table_name（表名称）、column_name（列名称）、datatype（数据类型）这3个元素；它们分别对应了【会员信息库】【姓名】【CHARACTER】这3个实际信息。
 
     - 图片:
-        地址: https://static.cleword.cn/uploads/56f2bf03/sSb9uZa08JLpdyVGt5h-b.webp.png
+        地址: https://static.cleword.cn/uploads/56f2bf03/-7G_UfeNnRlljHAthVj_X.webp.png
 
-    - 发言:
-        谁: 毛毛
-        说:
-          - 其实，数据表里字段（列）的增、删、改，无外乎就是问卷题目的添加、删除、修改。
-          - 而修改的操作又可分为修改列名、修改列类型、修改字段排序。
-
+    - 卡片:
+        姓名: 毛毛 
+        路径: 添加列 ADD COLUMN 测试
+        标题: 添加列 ADD COLUMN 测试
+        描述: 针对添加列 ADD COLUMN 知识的测试
 
                  
     - 大纲:
