@@ -25,20 +25,9 @@ $schema: Dialog
           - D. ALTER 年级专业班级 ADD TABLE 学生信息表 CHAR; 
         answer:
           - A. ALTER TABLE 学生信息表 ADD COLUMN 年级专业班级 CHAR;
-          - 解析：添加列的语法格式是ALTER TABLE **表名称** ADD **列名称** **列数据类型**，题中多出来的COLUMN可有可无。下面的DROP/ALTER/CHANGE COLUMN同理。
-
-
-    - Survey:
-        type: radio
-        title: 课前检测2
-              某个用户提交的问卷中，某道题目上的数据是缺失的，最有可能的原因是：
-        options:
-          - A.该题目未设置成恰当的数据类型
-          - B.该题目未设置成必填项  
-        answer:
-          - B.该题目未设置成必填项
-          
+          - 解析：添加列的语法格式是ALTER TABLE 表名称 ADD 列名称 列数据类型，题中多出来的COLUMN可有可无。下面的DROP/ALTER/CHANGE COLUMN同理。
+        
     - Utterance:
         name: 毛毛
         messages:
-          - 课前检测完成！！！                    
+          - 测试完成！！！                   
