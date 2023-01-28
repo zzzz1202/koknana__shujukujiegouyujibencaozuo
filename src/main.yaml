@@ -181,6 +181,7 @@ $schema: Dialog
         标题: vika维格表【会员信息库】实例操作
         内嵌路径: https://vika.cn/login
         首次进入: 是
+        描述: 设计一份问卷
         
 
     - 大纲:
