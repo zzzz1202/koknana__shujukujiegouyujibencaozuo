@@ -445,8 +445,8 @@ $schema: Dialog
         说:
           - ALTER COLUMN 其实和上面添加列的语法很像。把它语法拆分成几步更易理解：
           - |
-            - 1.定位至待修改的数据表（ALTER TABLE table_name）
-            - 2.定位至待修改的列（ALTER COLUMN column_name），并重新定义数据类型（datatype）
+            - 1. 定位至待修改的数据表（ALTER TABLE table_name）
+            - 2. 定位至待修改的列（ALTER COLUMN column_name），并重新定义数据类型（datatype）
 
     - 大纲:
         标题: 6.2 行记录操作
