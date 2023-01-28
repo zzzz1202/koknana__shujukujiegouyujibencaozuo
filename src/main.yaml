@@ -204,12 +204,10 @@ $schema: Dialog
     - 图片:
         地址: https://static.cleword.cn/uploads/56f2bf03/93g4CFjJJKbgN9sxvYGg1.webp.png
         对齐: 居中
-        大小: 1
 
     - 图片:
         地址: https://static.cleword.cn/uploads/56f2bf03/Y6E_ApU5gjt_BGNNp5Hd-.webp.png
         对齐: 居中
-        大小: 1
 
     - 发言:
         谁: 毛毛
@@ -249,7 +247,10 @@ $schema: Dialog
                   <td><img src="https://static.cleword.cn/uploads/56f2bf03/lMZLgh8hhg9Z9bAsSkVII.webp.png" height="200" width="200"></td>
                 </tr>
               </table>
-            - |
+
+    - 发言:
+        谁: 毛毛
+        说:
             - 而在Access，配置选择题还稍微麻烦些。
             - 具体步骤是【查阅向导】👉【自行键入所需值】。
             - |
