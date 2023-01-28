@@ -30,7 +30,7 @@ $schema: Dialog
       等级: 3
     - 标题: 6.1.2 删除列 DROP COLUMN
       等级: 3
-    - 标题: 6.1.3 创建/删除表格（CREATE/DROP TABLE）
+    - 标题: 6.1.3 修改列
       等级: 3
     - 标题: 6.2 行记录操作
       等级: 2
@@ -420,13 +420,33 @@ $schema: Dialog
         数据: ALTER TABLE 学生信息表 ADD 政治面貌 ENUM('群众','团员（未提交入党申请书）','团员（已提交入党申请书）','团员（入党积极分子）','团员（发展对象）','中共预备党员','中共党员');  
 
     - 大纲:
-        标题: 6.1.3 创建/删除表格（CREATE/DROP TABLE）
+        标题: 6.1.3 修改列
         等级: 3
 
-    - SQL沙盒:
-        类型: sqlite
-        数据: CREATE TABLE 新建维格表 (标题 CHAR,选项 ENUM(),附件 OLEOBJECT) CREATE TABLE 新建维格表 (标题 单行文本,选项 多选,附件 附件
-              )
+    - 发言:
+        谁: 毛毛
+        说:
+          - 修改列的操作，涉及到【列名称】【列数据类型】【列排序】等类型的信息，语法类型较多，比前面“添加列”“删除列”还复杂些。
+          - 一般在Access通识课考试中，考的最多的是ALTER COLUMN（只修改列类型），其它的几乎不考。
+          - 其它修改列操作，在多维表格同样有所涉及。适当拓展有助于你举一反三，日后拓展查资料更易理解。
+
+    - 大纲:
+        标题: 1. 只修改列类型 ALTER COLUMN
+        等级: 4
+
+    - 图片:
+        地址: https://static.cleword.cn/uploads/56f2bf03/d9PJz_AHyXXXEQthZnCtK.webp.png
+
+    - 图片:
+        地址: https://static.cleword.cn/uploads/56f2bf03/1rXUMMecupN-KONyHZnr6.webp.png       
+
+    - 发言:
+        谁: 毛毛
+        说:
+          - ALTER COLUMN 其实和上面添加列的语法很像。把它语法拆分成几步更易理解：
+          - |
+            - 1.定位至待修改的数据表（ALTER TABLE table_name）
+            - 2.定位至待修改的列（ALTER COLUMN column_name），并重新定义数据类型（datatype）
 
     - 大纲:
         标题: 6.2 行记录操作
