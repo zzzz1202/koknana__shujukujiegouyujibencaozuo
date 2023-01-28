@@ -448,6 +448,18 @@ $schema: Dialog
             - 1. 定位至待修改的数据表（ALTER TABLE table_name）
             - 2. 定位至待修改的列（ALTER COLUMN column_name），并重新定义数据类型（datatype）
 
+    - 发言:
+        谁: 毛毛
+        说:
+          - 同样，我们还是用测试题，来检验你是否理解👇
+
+      - 卡片:
+        姓名: 毛毛 
+        路径: 只修改列类型 ALTER COLUMN 测试
+        标题: 只修改列类型 ALTER COLUMN 测试
+        描述: 针对只修改列类型 ALTER COLUMN 知识的测试
+                
+
     - 大纲:
         标题: 6.2 行记录操作
         等级: 2

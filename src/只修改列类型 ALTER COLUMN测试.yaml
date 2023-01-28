@@ -1,0 +1,30 @@
+$schema: Dialog
+
+对话:
+  标题: 课前检测
+     
+  人物列表:
+    - 姓名: 毛毛 
+      地址: https://static.cleword.cn/uploads/e9937b29/7lF_laun5RonFfosfZH6K.png
+
+  内容:
+    
+    - 发言:
+        谁: 毛毛
+        说:
+        - 请你完成下面检测题。
+
+    - Survey:
+        type: radio
+        title: 关于【只修改列类型 ALTER COLUMN】操作的测试
+                Q：在《会员信息库》中，将名为“标题”的数据类型修改为文本（Text）。将该操作翻译为SQL语句。
+        options:
+          - A. ALTER TABLE 会员信息库 ALTER 标题 Text；
+          - B. ALTER TABLE 标题 ALTER COLUMN 会员信息库 Text；
+        answer:
+          - A. ALTER TABLE 会员信息库 ALTER 标题 Text
+        
+    - Utterance:
+        name: 毛毛
+        messages:
+          - 测试完成！！！                   
