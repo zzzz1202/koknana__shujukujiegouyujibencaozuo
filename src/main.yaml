@@ -204,10 +204,12 @@ $schema: Dialog
     - 图片:
         地址: https://static.cleword.cn/uploads/56f2bf03/93g4CFjJJKbgN9sxvYGg1.webp.png
         对齐: 居中
+        大小: 1
 
     - 图片:
         地址: https://static.cleword.cn/uploads/56f2bf03/Y6E_ApU5gjt_BGNNp5Hd-.webp.png
         对齐: 居中
+        大小: 1
 
     - 发言:
         谁: 毛毛
