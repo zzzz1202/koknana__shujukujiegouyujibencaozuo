@@ -1,0 +1,51 @@
+$schema: Dialog
+
+对话:
+  标题: 课后小测试
+     
+  人物列表:
+    - 姓名: 毛毛 
+      地址: https://static.cleword.cn/uploads/e9937b29/7lF_laun5RonFfosfZH6K.png
+
+  内容:
+
+    - 旁白: 正在进入 【课后小测试】
+
+    - 大纲:
+        标题: 课后小测试
+        等级: 1
+
+    - 发言:
+        谁: 毛毛
+        说:
+        - 请你完成下面两道课后测试题。
+
+    - Survey:
+        type: radio
+        title: 课后小测试 1
+                Q：在数据表《会员信息库》中批量删除多列，请问如何用一条SQL语句完成？
+        options:
+          - A. DROP TABLE 会员信息库 (政治面貌 CHAR, 邮箱 CHAR , 宿舍门牌号 DOUBLE)
+          - B. DROP COLUMN 会员信息库 (政治面貌, 邮箱, 宿舍门牌号)
+          - C. ALTER TABLE 会员信息库 DROP 政治面貌, DROP 邮箱, DROP 宿舍门牌号
+          - D. ALTER COLUMN 会员信息库 DROP 政治面貌, DROP 邮箱, DROP 宿舍门牌号
+        answer:
+          - C. ALTER TABLE 会员信息库 DROP 政治面貌, DROP 邮箱, DROP 宿舍门牌号
+
+    - Survey:
+        type: radio
+        title: 课后小测试 2
+                Q：在数据表《会员信息库》中批量添加多列，请问如何用一条SQL语句完成？
+        options:
+          - A. CREATE TABLE 会员信息库 ADD 邮箱 CHAR, ADD 宿舍门牌号 INT(4)
+          - B. ALTER TABLE 会员信息库 ADD 邮箱 CHAR, ADD 宿舍门牌号 INT(4) 
+          - C. ADD COLUMN 会员信息库 (邮箱 CHAR, 宿舍门牌号 INT(4)) 
+          - D. ALTER COLUMN 会员信息库 ADD 邮箱 CHAR, ADD 宿舍门牌号 INT(4)
+        answer:
+          - B. ALTER TABLE 会员信息库 ADD 邮箱 CHAR, ADD 宿舍门牌号 INT(4)
+
+    - Utterance:
+        name: 毛毛
+        messages:
+          - 测试完成！！！
+                   
