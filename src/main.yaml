@@ -573,11 +573,12 @@ $schema: Dialog
           - 注意：和【表名称】【列名称】【列类型】等元素不同，由于values这里代入了实际数据，所以value下的字符类信息要两侧带英文引号。
           - 当然，如果你要插入的记录中，都按照表中原有的完整列排序，你也可以在SQL语句中省略掉(columnA, columnB, ...)，就像这样：
           - |
-            ```INSERT INTO table_name 
-                VALUES
-                (valueA1, valueB1, ...), 
-                (valueA2, valueB2, ...), 
-                ...;
+            ```
+            INSERT INTO table_name 
+            VALUES
+            (valueA1, valueB1, ...), 
+            (valueA2, valueB2, ...), 
+            ...;
             ```
 
 
