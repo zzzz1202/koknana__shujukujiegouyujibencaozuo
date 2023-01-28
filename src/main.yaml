@@ -487,6 +487,12 @@ $schema: Dialog
 
     - 旁白: 上面的规则你都记住了吗？我们还是用测验题来看看吧👇
 
+    - 卡片:
+        姓名: 毛毛 
+        路径: 同时修改列名、列类型 CHANGE COLUMN 测试
+        标题: 同时修改列名、列类型 CHANGE COLUMN 测试
+        描述: 针对同时修改列名、列类型 CHANGE COLUMN 知识的测试
+
     - 大纲:
         标题: 6.2 行记录操作
         等级: 2
@@ -494,89 +500,6 @@ $schema: Dialog
     - 大纲:
         标题: 6.2.1 添加行记录（INSERT）
         等级: 3                                                
-
-    - 发言:
-        谁: 毛毛
-        说:
-          - 语法详见👇
-          - |
-            [SQL INSERT INTO 语句（点击即可打开）](https://www.runoob.com/sql/sql-insert.html)
-
-    - SQL沙盒:
-        类型: sqlite
-        数据: INSERT INTO table_name
-              (column1,column2,column3,...)
-              VALUES
-              (value1_1,value1_2,value1_3,...),
-              (value2_1,value2_2,value2_3,...),
-              ...;
-
-    - 发言:
-        谁: 毛毛
-        说:
-          - |
-            **实例👇**
-
-    - SQL沙盒:
-        类型: sqlite
-        数据: INSERT INTO 会员信息库 (姓名, 性别, 学号, 年级专业班级)
-              VALUES ('罗辑','男',202124310879,'21日语8班');
-
-    - 大纲:
-        标题: 6.2.2 更新行记录（UPDATE）
-        等级: 3                                                
-
-    - 发言:
-        谁: 毛毛
-        说:
-          - 语法详见👇
-          - |
-            [SQL UPDATE 语句（点击即可打开）](https://www.runoob.com/sql/sql-update.html)
-
-    - SQL沙盒:
-        类型: sqlite
-        数据: UPDATE table_name
-              SET column1 = value1, column2 = value2, ...
-              WHERE condition;
-
-    - 发言:
-        谁: 毛毛
-        说:
-          - |
-            **实例👇**
-
-    - SQL沙盒:
-        类型: sqlite
-        数据: UPDATE 会员信息库
-              SET 宿舍区 = '启林北', 所在学院 = '外国语学院'
-              WHERE 姓名 = '罗辑'   
-
-    - 大纲:
-        标题: 6.2.3 删除行记录（DELETE）
-        等级: 3                                                
-
-    - 发言:
-        谁: 毛毛
-        说:
-          - 语法详见👇
-          - |
-            [SQL DELETE 语句（点击即可打开）](https://www.runoob.com/sql/sql-delete.html)
-
-    - SQL沙盒:
-        类型: sqlite
-        数据: DELETE FROM table_name
-              WHERE condition;
-
-    - 发言:
-        谁: 毛毛
-        说:
-          - |
-            **实例👇**
-
-    - SQL沙盒:
-        类型: sqlite
-        数据: DELETE FROM 会员信息库
-              WHERE 姓名 = '罗辑'                        
 
     - 大纲:
         标题: 总结

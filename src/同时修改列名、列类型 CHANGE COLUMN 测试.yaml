@@ -1,0 +1,53 @@
+$schema: Dialog
+
+对话:
+  标题: 同时修改列名、列类型 CHANGE COLUMN 测试
+     
+  人物列表:
+    - 姓名: 毛毛 
+      地址: https://static.cleword.cn/uploads/e9937b29/7lF_laun5RonFfosfZH6K.png
+
+  内容:
+
+    - 旁白: 正在进入 【同时修改列名、列类型 CHANGE COLUMN 测试】
+
+    - 大纲:
+        标题: 同时修改列名、列类型 CHANGE COLUMN 测试
+        等级: 1
+
+    - 发言:
+        谁: 毛毛
+        说:
+        - 请你完成下面检测题。
+
+    - Survey:
+        type: radio
+        title: 关于【同时修改列名、列类型 CHANGE COLUMN】操作的测试1
+                Q：在《会员信息库》中，把名为“附件”的文件类题型（SQL中可用“OLEOBJECT”），改为数字类题型（SQL中可用“DOUBLE”），并重命名为“学号”。请用SQL完成该操作。
+        options:
+          - A. ALTER TABLE 会员信息库 CHANGE COLUMN 学号 附件 OLEOBJECT;
+          - B. ALTER TABLE 会员信息库 CHANGE 学号 附件 DOUBLE;
+          - C. ALTER TABLE 会员信息库 CHANGE COLUMN 附件 学号 DOUBLE;
+          - D. ALTER TABLE 会员信息库 CHANGE 附件 学号 OLEOBJECT;
+        answer:
+          - C. ALTER TABLE 会员信息库 CHANGE COLUMN 附件 学号 DOUBLE;
+
+    - Survey:
+        type: radio
+        title: 关于【同时修改列名、列类型 CHANGE COLUMN】操作的测试2
+                Q：在《会员信息库》中，把名为“标题”的文本类字段改名为“姓名”。请用SQL完成该操作。
+        options:
+          - A. ALTER TABLE 会员信息库 CHANGE COLUMN 姓名 标题; 
+          - B. ALTER TABLE 会员信息库 CHANGE 标题 姓名;
+          - C. ALTER TABLE 会员信息库 CHANGE COLUMN 标题 姓名 DOUBLE;
+          - D. ALTER TABLE 会员信息库 CHANGE COLUMN 标题 姓名 CHAR;
+        answer:
+          - D. ALTER TABLE 会员信息库 CHANGE COLUMN 标题 姓名 CHAR;
+
+    - Utterance:
+        name: 毛毛
+        messages:
+          - 测试完成！！！
+          - 上面两道题你都做对了吗？
+          - 如果是，那么恭喜你，记住了上面的规则！
+          - 如果不是，那你需要课后再多多刷题复习啦。                   
