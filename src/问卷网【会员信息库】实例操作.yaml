@@ -22,8 +22,8 @@ $schema: Dialog
         等级: 1
 
     - 更新练习场:
-        内嵌路径: https://www.wenjuan.com/edit/survey/63d0cd635d2f823afbecca40/?create=1#apply
-
+        内嵌路径: https://www.wenjuan.com/list/
+        
     - 发言:
         谁: 毛毛
         说:
