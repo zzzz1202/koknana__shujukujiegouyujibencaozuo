@@ -349,6 +349,8 @@ $schema: Dialog
     - 图片:
         地址: https://static.cleword.cn/uploads/56f2bf03/-7G_UfeNnRlljHAthVj_X.webp.png
 
+    - 旁白: 来做个测试题试试吧~
+
     - 卡片:
         姓名: 毛毛 
         路径: 添加列 ADD COLUMN 测试
@@ -448,10 +450,7 @@ $schema: Dialog
             - 1. 定位至待修改的数据表（ALTER TABLE table_name）
             - 2. 定位至待修改的列（ALTER COLUMN column_name），并重新定义数据类型（datatype）
 
-    - 发言:
-        谁: 毛毛
-        说:
-          - 同样，我们还是用测试题，来检验你是否理解👇
+    - 旁白: 同样，我们还是用测试题，来检验你是否理解👇
 
     - 卡片:
         姓名: 毛毛 
@@ -463,6 +462,15 @@ $schema: Dialog
         标题: 2. 同时修改列名、列类型 CHANGE COLUMN
         等级: 4
 
+    - 图片:
+        地址: https://static.cleword.cn/uploads/56f2bf03/1hx9BgE8Fh5yuaWufA58h.webp.png
+        
+    - 图片:
+        地址: https://static.cleword.cn/uploads/56f2bf03/_HQRR-PqqwvxpWdrbA1u4.webp.png
+
+    - 图片:
+        地址: https://static.cleword.cn/uploads/56f2bf03/GwXEgEeb6tEyAGcEHG-Yr.webp.png
+
     - 发言:
         谁: 毛毛
         说:
@@ -470,6 +478,8 @@ $schema: Dialog
           - |
             - 你可以同时修改列类型和列名，**但旧列名在前，新列名在后**（对照英语的change from ... to ... 语序：由……改成……）
             - 你可以只改列名，但要记得**写上原有的列类型**。 
+
+    - 旁白: 上面的规则你都记住了吗？我们还是用测验题来看看吧👇
 
     - 大纲:
         标题: 6.2 行记录操作
