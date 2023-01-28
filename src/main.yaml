@@ -229,24 +229,24 @@ $schema: Dialog
         说:
           - 对于选择题，无论是多维表格还是传统问卷工具，设置起来比Access方便些。
           - 多维表格的单选，还能弄成下拉菜单的形式。
-          - |
-            <table>
-              <tr>
-                <td><strong>vika</strong></td>
-                <td><strong>腾讯收集表</strong></td>
-                <td><strong>问卷星</strong></td>
-              </tr> 
-                <tr>
-                  <td><img src="https://static.cleword.cn/uploads/56f2bf03/rAz4_ryYDXg916-jKWzxC.webp.png" height="200" width="200"></td>
-                  <td><img src="https://static.cleword.cn/uploads/56f2bf03/2DjPpvr4O0NKzGgwoQ8Kf.webp.png" height="200" width="200"></td>
-                </tr>
-                <tr>                  
-                  <td><img src="https://static.cleword.cn/uploads/56f2bf03/BGvOyZD-EpGx8jTNZntWr.webp.png" height="200" width="200"></td>
-                </tr>
-                <tr>                  
-                  <td><img src="https://static.cleword.cn/uploads/56f2bf03/lMZLgh8hhg9Z9bAsSkVII.webp.png" height="200" width="200"></td>
-                </tr>
-              </table>
+
+    - 旁白: 下面展示vika维格表的【下拉菜单】
+
+    - 图片:
+        地址: https://static.cleword.cn/uploads/56f2bf03/NqJuYupqyzP5CY-7REc8I.webp.png
+        
+    - 图片:
+        地址: https://static.cleword.cn/uploads/56f2bf03/Gs78sGmiO4tqhPNZIgDH6.webp.png
+
+    - 旁白: 下面展示腾讯收集表的【下拉菜单】    
+
+    - 图片:
+        地址: https://static.cleword.cn/uploads/56f2bf03/479dk8O9hJ7I8ZVEB9dHD.webp.png
+
+    - 旁白: 下面展示问卷星的【下拉菜单】
+
+    - 图片:
+        地址: https://static.cleword.cn/uploads/56f2bf03/MzYgVP-9Z8t5DRALtMn5O.webp.png
 
     - 发言:
         谁: 毛毛
@@ -255,16 +255,20 @@ $schema: Dialog
             - 具体步骤是【查阅向导】👉【自行键入所需值】。
             - |
               [Access怎么设置下拉列表?（点击即可打开）](https://jingyan.baidu.com/article/17bd8e52f755dbc4ab2bb880.html) 
-            - |
-              <table>
-                <tr>
-                  <td><strong><img src="https://static.cleword.cn/uploads/56f2bf03/YduSk9lxA6ar_TaiBW3_x.webp.png" height="200" width="200"></strong></td>
-                  <td><strong><img src="https://static.cleword.cn/uploads/56f2bf03/VYjdMQwqgxvoo9iJmuadK.webp.png" height="200" width="200"></strong></td>
-                  <td><strong><img src="https://static.cleword.cn/uploads/56f2bf03/k1dNJlhaZ3oCwFZgsAZI1.webp.png" height="200" width="200"></strong></td>
-                  <td><strong><img src="https://static.cleword.cn/uploads/56f2bf03/KlBfR-4h3n7JiWQKy26ap.webp.png" height="200" width="200"></strong></td>
-                </tr>
-              </table> 
-            - |
+
+    - 发言:
+        谁: 毛毛
+        说:
+          - Access的下拉列表按照下图顺序进行
+          - |
+            1.<img src="https://static.cleword.cn/uploads/56f2bf03/B_NjFgb2y_WItIRyXSYU5.webp.png" height="200" width="200">
+            2.<img src="https://static.cleword.cn/uploads/56f2bf03/8tx6nDourmirGiH5M14fL.webp.png" height="200" width="200">
+            3.<img src="https://static.cleword.cn/uploads/56f2bf03/NvlwWrVVT6XEYaT57lCjg.webp.png" height="200" width="200">
+            4.<img src="https://static.cleword.cn/uploads/56f2bf03/DCGJTfJnnOFTYvVeZ6frz.webp.png" height="200" width="200">
+
+    - 发言:
+        谁: 毛毛
+        说:
             - 之所以步骤更多，是因为Access【查阅向导】字段，在vika除了对应选择题，还对应神奇关联题。
             - 神奇关联题与选择题有一定渊源，所以在Access它们是一起的。
             - 但神奇关联用来连接其他表的数据，能更灵活调整选项。
