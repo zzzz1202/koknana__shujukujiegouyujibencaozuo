@@ -1,7 +1,7 @@
 $schema: Dialog
 
 对话:
-  标题: 课前检测
+  标题: 只修改列类型 ALTER COLUMN 测试
      
   人物列表:
     - 姓名: 毛毛 
