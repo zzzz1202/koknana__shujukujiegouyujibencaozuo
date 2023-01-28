@@ -11,6 +11,10 @@ $schema: Dialog
 
     - 旁白: 正在进入 【删除列 DROP COLUMN 测试】
 
+    - 大纲:
+        标题: 删除列 DROP COLUMN 测试
+        等级: 1
+
     - 发言:
         谁: 毛毛
         说:

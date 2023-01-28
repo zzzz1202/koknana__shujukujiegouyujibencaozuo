@@ -11,6 +11,10 @@ $schema: Dialog
 
     - 旁白: 正在进入 【只修改列类型 ALTER COLUMN 测试】
 
+    - 大纲:
+        标题: 只修改列类型 ALTER COLUMN 测试
+        等级: 1
+
     - 发言:
         谁: 毛毛
         说:
