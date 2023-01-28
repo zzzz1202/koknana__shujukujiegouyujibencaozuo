@@ -377,12 +377,13 @@ $schema: Dialog
         说:
           - 上面的SQL语句，其实可以拆成两行来写，各行分别对应上述两个小步骤：
           - |
-            ```ALTER TABLE table_name 
-              //-- 定位至待修改的数据表
+            ```
+            ALTER TABLE table_name 
+            //-- 定位至待修改的数据表
 
-              ADD column_name datatype 
-              //-- 在该数据表中，定义新增列的名称和类型
-              ```
+            ADD column_name datatype 
+            //-- 在该数据表中，定义新增列的名称和类型
+            ```
 
  
             
