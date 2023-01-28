@@ -1,0 +1,40 @@
+$schema: Dialog
+
+对话:
+  标题: 课前检测
+     
+  人物列表:
+    - 姓名: 毛毛 
+      地址: https://static.cleword.cn/uploads/e9937b29/7lF_laun5RonFfosfZH6K.png
+
+  内容:
+    
+    - 发言:
+        谁: 毛毛
+        说:
+        - 请你完成下面检测题。
+
+    - Survey:
+        type: radio
+        title: 关于【删除列 DROP COLUMN】操作的测试
+              Q：在《会员信息库》问卷中，删除名为“姓名”的题目。请把该操作翻译成SQL语句。
+        options:
+          - A. ALTER TABLE 姓名 DROP COLUMN 会员信息库；
+          - B. ALTER TABLE 会员信息库 DROP COLUMN 姓名；
+        answer:
+          - B. ALTER TABLE 会员信息库 DROP COLUMN 姓名；
+        
+    - Utterance:
+        name: 毛毛
+        messages:
+          - 测试完成！！！
+
+    - 图片:
+        地址: https://static.cleword.cn/uploads/56f2bf03/ua6Agv-Jyxo446UgqQT-E.webp.png  
+
+    - Utterance:
+        name: 毛毛
+        messages:
+          - 上面的题如果你选对了，说明你已经懂得区分表和列在SQL语句中的位置，后续学习大多都是类比，直接照着图套模板就完事了。
+          - 如果选错了，那么我要告诉你：学会总结和推测，可以帮你体系化地理解知识点，从而省掉很多重复记忆。
+          - 回看脑图，你会发现“增加列”“删除列”“修改列”操作，都是以【ALTER TABLE table_name】的格式开头，列操作的区别只体现在这个前缀之后。

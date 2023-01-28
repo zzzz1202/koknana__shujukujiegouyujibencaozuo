@@ -389,6 +389,20 @@ $schema: Dialog
         标题: 6.1.2 删除列 DROP COLUMN
         等级: 3
 
+    - 图片:
+        地址: https://static.cleword.cn/uploads/56f2bf03/P_ofOAsHyX7hoSIcU8C7X.webp.png
+        
+    - 发言:
+        谁: 毛毛
+        说:
+          - 删除列的SQL语句，比上面添加列的语法还简单。这里我打算先把测验题放上来。
+
+    - 卡片:
+        姓名: 毛毛 
+        路径: 删除列 DROP COLUMN 测试
+        标题: 删除列 DROP COLUMN 测试
+        描述: 针对删除列 DROP COLUMN 知识的测试
+
     - SQL沙盒:
         类型: sqlite
         数据: ALTER TABLE 新建维格表 CHANGE 标题 姓名 CHAR;
