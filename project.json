@@ -1,6 +1,10 @@
 {
-  "input": "src",
+  "name": "L2 表和问卷的基本操作",
+  "description": "本关主要实操问卷题目(列)的增删改，类比对应SQL操作",
+  "version": "0.0.1",
   "main": "main",
+  "input": "src",
+  "output": "out",
   "schema": {
     "url": "https://cleword.cn/modelling/surfer/schema"
   },
@@ -8,8 +12,5 @@
     "name": "Surfer",
     "url": "https://cleword.cn/client/surfer/#/system"
   },
-  "version": "0.0.1",
-  "output": "out",
-  "name": "数据库结构与基本操作",
-  "description": ""
+  "cover": "https://static.cleword.cn/uploads/e582cfb7/AICL45iLG7w7QwlNcyjIq.webp.png"
 }
