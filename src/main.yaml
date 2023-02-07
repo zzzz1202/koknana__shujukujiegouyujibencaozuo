@@ -182,7 +182,9 @@ $schema: Dialog
         内嵌路径: https://vika.cn/login
         首次进入: 是
         描述: 设计一份问卷
-        
+        参数: 
+          vika:
+            表格标识: shrekJKBHFtGmy55WmEL3
 
     - 大纲:
         标题: 5.字段类型及配置差异
