@@ -22,8 +22,8 @@ $schema: Dialog
         等级: 1
 
     - 更新练习场:
-        内嵌路径: https://docs.qq.com/form/page/DYk1mbERMVkFodHdy?u=e42dfcb9531e45069f89c17b052de50d#/edit
-
+        内嵌路径: https://docs.qq.com/form/page/DV2FMVHdMTXZDSmRv?create_type=2&from_page=doc_list_new_form&templateId=25000&u=ebb60b11579b44779a710b5c66cfad17#/edit
+        
     - 发言:
         谁: 毛毛
         说:
