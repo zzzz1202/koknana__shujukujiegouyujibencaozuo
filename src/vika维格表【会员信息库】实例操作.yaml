@@ -38,11 +38,6 @@ $schema: Dialog
         标题: vika维格表【会员信息库】实例操作
         等级: 1
 
-    - 更新练习场:
-        类型: vika
-        参数:
-          vika:
-            表格标识: shrYLSd6V8P2AfK7P9CgC
 
     - 大纲:
         标题: 1.注册/登录vika
