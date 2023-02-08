@@ -73,17 +73,17 @@ $schema: Dialog
         标题: 2. 修改维格列(题目)的名称和类型
         等级: 1 
 
-    - 旁白: 修改维格列(题目)的名称和类型
-
-    - 图片:
-        地址: https://static.cleword.cn/uploads/56f2bf03/-AyKMCktIh8zM1x0X-jvy.webp.png   
-
     - 发言:
         谁: 毛毛
         说:
           - 我们知道，一个维格列，相当于问卷中的一道题目
           - 接下来我们来修改前面三个维格列修改名称和数据类型
           - 将鼠标移动到其中一列的列名，其右侧会出现含三个圆点的符号，然后点击它。
+
+    - 旁白: 修改维格列(题目)的名称和类型
+
+    - 图片:
+        地址: https://static.cleword.cn/uploads/56f2bf03/-AyKMCktIh8zM1x0X-jvy.webp.png  
 
     - 发言:
         谁: 毛毛
