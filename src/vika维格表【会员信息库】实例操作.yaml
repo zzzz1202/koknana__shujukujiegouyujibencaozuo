@@ -44,6 +44,24 @@ $schema: Dialog
 
     - 旁白: 多维格表生成表单          
 
+    - 发言:
+        谁: 毛毛
+        说:
+          - 现在请你在右侧的练习场中找到【维格视图】，并点击其右边的加号
+          - 打开后你会看到可以创建五个视图和一个神奇表单
+
+    - 图片:
+        地址: https://static.cleword.cn/uploads/56f2bf03/Oi9DtlmUBMi-L3kmRfYvW.webp.png      
+
+    - 发言:
+        谁: 毛毛
+        说:
+          - 接下来我们点击【神奇表单】
+          - 再点击【生成神奇表单】即可创建一个基于数据表的“问卷”
+
+    - 图片:
+        地址: https://static.cleword.cn/uploads/56f2bf03/q6YhuPF5FMlFNn4bn9MLf.webp.png      
+
     - 大纲:
         标题: 1. 创建新表（问卷）
         等级: 1      
