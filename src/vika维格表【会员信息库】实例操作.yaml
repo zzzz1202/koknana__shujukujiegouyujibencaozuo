@@ -62,6 +62,11 @@ $schema: Dialog
     - 图片:
         地址: https://static.cleword.cn/uploads/56f2bf03/q6YhuPF5FMlFNn4bn9MLf.webp.png      
 
+    - 发言:
+        谁: 毛毛
+        说:
+          - 那么接下来就自己做一个新的会员信息库吧！
+
     - 大纲:
         标题: 1. 创建新表（问卷）
         等级: 1      
