@@ -1,7 +1,7 @@
 {
   "name": "L2 表和问卷的基本操作",
   "description": "本关主要实操问卷题目(列)的增删改，类比对应SQL操作",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "main": "main",
   "input": "src",
   "output": "out",
