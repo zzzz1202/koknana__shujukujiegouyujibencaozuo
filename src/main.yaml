@@ -175,6 +175,9 @@ $schema: Dialog
         首次进入: 是
         内嵌路径: https://vika.cn/share/shrQEamMT1UYTk4qiaqcM
 
+    - 内嵌:
+        链接: https://www.pexels.com/zh-cn/photo/copyspace-7048017/
+
 
     - 大纲:
         标题: 5.字段类型及配置差异
