@@ -173,9 +173,8 @@ $schema: Dialog
         标题: vika维格表【会员信息库】实例操作
         描述: 设计一份问卷
         首次进入: 是
-        参数: 
-          vika:
-            表格标识: shrQEamMT1UYTk4qiaqcM
+        内嵌路径: https://vika.cn/share/shrQEamMT1UYTk4qiaqcM
+
 
     - 大纲:
         标题: 5.字段类型及配置差异
